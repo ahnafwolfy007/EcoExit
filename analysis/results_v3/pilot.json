@@ -1,0 +1,81 @@
+{
+ "cameras": 125,
+ "full_vs_registered_max_abs_diff": 0.0,
+ "weeks_2": {
+  "cameras_with_captures": 125,
+  "median_frames": 106.0,
+  "rho_with_full_W": 0.5203227055256777,
+  "rho_with_gain": 0.5058587149632507,
+  "rho_with_gain_ci": [
+   0.36844195174185734,
+   0.6260319428476515
+  ],
+  "within": {
+   "lila_lynx": 0.2323076923076923,
+   "lila_nkhotakota": 0.5292307692307692,
+   "lila_orinoquia": 0.2692307692307692,
+   "lila_swg": 0.28615384615384615,
+   "lila_wellington": 0.6576923076923078
+  },
+  "same_side_0_02": 0.752,
+  "same_side_0_05": 0.648
+ },
+ "weeks_4": {
+  "cameras_with_captures": 125,
+  "median_frames": 191.0,
+  "rho_with_full_W": 0.54350313902236,
+  "rho_with_gain": 0.56169978755794,
+  "rho_with_gain_ci": [
+   0.41947883123845947,
+   0.6720976496215234
+  ],
+  "within": {
+   "lila_lynx": 0.5638461538461538,
+   "lila_nkhotakota": 0.4723076923076923,
+   "lila_orinoquia": 0.4623076923076923,
+   "lila_swg": 0.34615384615384615,
+   "lila_wellington": 0.6507692307692308
+  },
+  "same_side_0_02": 0.752,
+  "same_side_0_05": 0.632
+ },
+ "weeks_8": {
+  "cameras_with_captures": 125,
+  "median_frames": 337.0,
+  "rho_with_full_W": 0.5345929339477726,
+  "rho_with_gain": 0.5742980030721966,
+  "rho_with_gain_ci": [
+   0.4409217487832223,
+   0.6907017201702649
+  ],
+  "within": {
+   "lila_lynx": 0.633076923076923,
+   "lila_nkhotakota": 0.45692307692307693,
+   "lila_orinoquia": 0.47846153846153844,
+   "lila_swg": 0.3861538461538461,
+   "lila_wellington": 0.6615384615384615
+  },
+  "same_side_0_02": 0.744,
+  "same_side_0_05": 0.68
+ },
+ "weeks_13": {
+  "cameras_with_captures": 125,
+  "median_frames": 512.0,
+  "rho_with_full_W": 0.616921658986175,
+  "rho_with_gain": 0.597615975422427,
+  "rho_with_gain_ci": [
+   0.4690143863781527,
+   0.7024410631875729
+  ],
+  "within": {
+   "lila_lynx": 0.7407692307692308,
+   "lila_nkhotakota": 0.4676923076923077,
+   "lila_orinoquia": 0.5569230769230769,
+   "lila_swg": 0.5038461538461538,
+   "lila_wellington": 0.5892307692307692
+  },
+  "same_side_0_02": 0.744,
+  "same_side_0_05": 0.672
+ },
+ "full_rho_with_gain": 0.585800307219662
+}
